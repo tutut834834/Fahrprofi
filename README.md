@@ -2,7 +2,7 @@
 
 ### Kostenloser interaktiver Fahrsimulator zur Vorbereitung auf die praktische Führerscheinprüfung der Klasse B
 
-**Developed by KielStudios | Alexander Kiel**
+
 
 [![Play Now](https://img.shields.io/badge/Jetzt_spielen-Kostenlos-2ea44f?style=for-the-badge)](https://fahrpruefung-simulator.pages.dev)
 [![PayPal](https://img.shields.io/badge/Support-PayPal-00457C?style=for-the-badge&logo=paypal)](https://paypal.me/KielStudios)
