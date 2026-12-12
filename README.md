@@ -19,6 +19,9 @@
 - Direkt im Browser verfügbar
 - Freiwillige finanzielle Unterstützung möglich
 
+  <img width="1908" height="866" alt="image" src="https://github.com/user-attachments/assets/7b745714-4f84-4aef-b356-9cab505eb98c" />
+
+
 ---
 
 ## 1. Über das Projekt
@@ -410,6 +413,9 @@ Its areas of interest include:
 The underlying philosophy is that technology should serve people, support education and contribute to the common good.
 
 ## 16. About the Developer
+
+<img width="676" height="840" alt="image" src="https://github.com/user-attachments/assets/c558917a-35b2-49e3-b4d3-8d926f19db85" />
+
 
 Interdisciplinary interests include software engineering, artificial intelligence, mathematics, cybersecurity, financial technology and the philosophy of technology.
 
