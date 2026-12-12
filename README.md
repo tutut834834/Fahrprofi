@@ -411,14 +411,6 @@ The underlying philosophy is that technology should serve people, support educat
 
 ## 16. About the Developer
 
-**Alexander Kiel**
-
-Academic background:
-
-- MSc Computer Science – Cyber Security, TU Delft
-- MSc Econometrics – Quantitative Finance, Erasmus University Rotterdam
-- MSc Philosophy, Erasmus University Rotterdam
-
 Interdisciplinary interests include software engineering, artificial intelligence, mathematics, cybersecurity, financial technology and the philosophy of technology.
 
 Fahrprofi combines technical development with an interest in practical education and accessible digital solutions.
@@ -437,7 +429,6 @@ Users should always follow applicable traffic regulations and the instructions o
 
 ## 18. Copyright and Intellectual Property
 
-© 2026 Alexander Kiel / KielStudios
 
 All rights reserved in the original application materials to the extent applicable.
 
